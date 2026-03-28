@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account Deletion Guide - Fitness Tracker App</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: white;
+            min-height: 100vh;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 0;
+            border-bottom: 3px solid #007AFF;
+        }
+
+        h1 {
+            font-size: 32px;
+            color: #007AFF;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #666;
+            font-size: 16px;
+        }
+
+        .warning-box {
+            background: #fff3cd;
+            border: 2px solid #ffc107;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 30px 0;
+        }
+
+        .warning-box h2 {
+            color: #856404;
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .warning-box p {
+            color: #856404;
+        }
+
+        .danger-box {
+            background: #f8d7da;
+            border: 2px solid #dc3545;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 30px 0;
+        }
+
+        .danger-box h2 {
+            color: #721c24;
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .danger-box ul {
+            margin-left: 20px;
+            color: #721c24;
+        }
+
+        section {
+            margin: 40px 0;
+        }
+
+        h2 {
+            font-size: 24px;
+            color: #333;
+            margin: 30px 0 15px 0;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e0e0e0;
+        }
+
+        h3 {
+            font-size: 18px;
+            color: #007AFF;
+            margin: 20px 0 10px 0;
+        }
+
+        p {
+            margin: 15px 0;
+        }
+
+        ul, ol {
+            margin: 15px 0;
+            padding-left: 30px;
+        }
+
+        li {
+            margin: 8px 0;
+        }
+
+        .step {
+            background: #f8f9fa;
+            border-left: 4px solid #007AFF;
+            padding: 15px 20px;
+            margin: 15px 0;
+            border-radius: 4px;
+        }
+
+        .step h3 {
+            margin-top: 0;
+        }
+
+        .data-item {
+            background: #f8f9fa;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 6px;
+            border-left: 4px solid #28a745;
+        }
+
+        .data-item h4 {
+            color: #28a745;
+            margin-bottom: 5px;
+        }
+
+        .data-item p {
+            color: #666;
+            font-size: 14px;
+            margin: 0;
+        }
+
+        .faq-item {
+            margin: 20px 0;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 6px;
+        }
+
+        .faq-question {
+            font-weight: 600;
+            color: #007AFF;
+            margin-bottom: 8px;
+        }
+
+        .faq-answer {
+            color: #666;
+        }
+
+        .contact-box {
+            background: #e7f3ff;
+            border: 2px solid #007AFF;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 30px 0;
+            text-align: center;
+        }
+
+        .contact-box h3 {
+            color: #007AFF;
+            margin-bottom: 10px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #007AFF;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 6px;
+            margin: 10px 0;
+            font-weight: 600;
+        }
+
+        .btn:hover {
+            background: #0056b3;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 0;
+            margin-top: 50px;
+            border-top: 2px solid #e0e0e0;
+            color: #666;
+            font-size: 14px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+
+            h2 {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Account Deletion Guide</h1>
+            <p class="subtitle">How to permanently delete your account and data</p>
+        </header>
+
+        <div class="danger-box">
+            <h2>⚠️ Important: This Action is Permanent</h2>
+            <p><strong>Deleting your account cannot be undone.</strong> Once deleted:</p>
+            <ul>
+                <li>All your data will be permanently removed</li>
+                <li>You cannot recover your account or data</li>
+                <li>Your username may become available to others</li>
+                <li>Active subscriptions will be canceled (no refunds)</li>
+            </ul>
+        </div>
+
+        <section>
+            <h2>📋 What Gets Deleted</h2>
+
+            <div class="data-item">
+                <h4>Profile Information</h4>
+                <p>Username, bio, profile picture, email, and settings</p>
+            </div>
+
+            <div class="data-item">
+                <h4>Fitness Data</h4>
+                <p>All meal logs, photos, training sessions, and videos</p>
+            </div>
+
+            <div class="data-item">
+                <h4>Progress & Goals</h4>
+                <p>Nutrition goals, streaks, XP, levels, and achievements</p>
+            </div>
+
+            <div class="data-item">
+                <h4>Social Connections</h4>
+                <p>Friends list, groups, messages, and challenges</p>
+            </div>
+
+            <div class="data-item">
+                <h4>Subscription Data</h4>
+                <p>Payment information and subscription history</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>📱 Step-by-Step Instructions</h2>
+
+            <div class="step">
+                <h3>Step 1: Open Settings</h3>
+                <ol>
+                    <li>Launch the app</li>
+                    <li>Tap on the <strong>Profile</strong> tab</li>
+                    <li>Tap the <strong>Settings</strong> icon (top right)</li>
+                </ol>
+            </div>
+
+            <div class="step">
+                <h3>Step 2: Navigate to Delete Account</h3>
+                <ol>
+                    <li>Scroll down to the <strong>Account</strong> section</li>
+                    <li>Tap on <strong>Delete Account</strong></li>
+                </ol>
+            </div>
+
+            <div class="step">
+                <h3>Step 3: Review Warnings</h3>
+                <p>Read through all the information about what will be deleted and make sure you understand the consequences.</p>
+            </div>
+
+            <div class="step">
+                <h3>Step 4: Confirm Deletion</h3>
+                <ol>
+                    <li>Check the confirmation box</li>
+                    <li>Type <strong>DELETE</strong> (in capital letters)</li>
+                    <li>Tap <strong>Delete My Account Forever</strong></li>
+                </ol>
+            </div>
+
+            <div class="step">
+                <h3>Step 5: Final Confirmation</h3>
+                <ol>
+                    <li>Review the final warning</li>
+                    <li>Tap <strong>Delete Forever</strong> to proceed</li>
+                    <li>Or tap <strong>Cancel</strong> to keep your account</li>
+                </ol>
+            </div>
+
+            <div class="step">
+                <h3>Step 6: Account Deleted</h3>
+                <p>Your account is deleted immediately and you'll be signed out automatically.</p>
+            </div>
+        </section>
+
+        <div class="warning-box">
+            <h2>⏱️ Data Deletion Timeline</h2>
+            <ul>
+                <li><strong>Immediate:</strong> Most data is deleted instantly</li>
+                <li><strong>Legal Compliance:</strong> Some data retained up to 90 days</li>
+                <li><strong>Backups:</strong> May take up to 30 days to fully remove</li>
+                <li><strong>Analytics:</strong> Anonymous data may be retained</li>
+            </ul>
+        </div>
+
+        <section>
+            <h2>🤔 Before You Delete</h2>
+            <p>Consider these alternatives before permanently deleting your account:</p>
+
+            <h3>Take a Break</h3>
+            <p>Simply log out of the app. You can return anytime and all your data will be preserved.</p>
+
+            <h3>Adjust Privacy Settings</h3>
+            <p>Review your privacy settings, control who can see your profile, and manage friend connections.</p>
+
+            <h3>Block Specific Users</h3>
+            <p>If you're having issues with specific users, you can block them without deleting your account.</p>
+
+            <h3>Export Your Data</h3>
+            <p>Take screenshots of important information, save meal photos, or download training videos you want to keep.</p>
+
+            <h3>Contact Support</h3>
+            <p>We may be able to help resolve your issue without requiring account deletion.</p>
+        </section>
+
+        <section>
+            <h2>💳 Subscription Information</h2>
+
+            <h3>What Happens to Your Subscription</h3>
+            <ul>
+                <li>Active subscriptions are canceled immediately</li>
+                <li>No refunds for the remaining time in your current billing period</li>
+                <li>All premium features will be lost permanently</li>
+            </ul>
+
+            <h3>Cancel Subscription Without Deleting Account</h3>
+            <p>If you only want to cancel your subscription:</p>
+            <ol>
+                <li>Go to Settings > Subscription</li>
+                <li>Follow cancellation instructions for your platform (App Store or Play Store)</li>
+            </ol>
+        </section>
+
+        <section>
+            <h2>❓ Frequently Asked Questions</h2>
+
+            <div class="faq-item">
+                <div class="faq-question">Can I recover my account after deletion?</div>
+                <div class="faq-answer">No. Account deletion is permanent and cannot be reversed.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">How long does it take to delete my account?</div>
+                <div class="faq-answer">Your account is deleted immediately. However, backup systems may take up to 30 days to fully remove all data.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Will my messages be deleted from other users' chats?</div>
+                <div class="faq-answer">Yes, all messages you sent will be deleted from everyone's message history.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Can I use the same email address again?</div>
+                <div class="faq-answer">Yes, after your account is deleted, the email address becomes available for registration again.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">What happens to challenges I created?</div>
+                <div class="faq-answer">All challenges you created will be deleted, and participants will be notified.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">What happens to groups I created?</div>
+                <div class="faq-answer">Groups you created will be deleted if you're the only admin. If there are other admins, the group continues without you.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Can I download my data before deleting?</div>
+                <div class="faq-answer">Currently, there is no automated export feature. We recommend taking screenshots or saving important information manually before deletion.</div>
+            </div>
+        </section>
+
+        <div class="contact-box">
+            <h3>Need Help?</h3>
+            <p>If you have questions or need assistance with account deletion:</p>
+            <p><strong>In-App:</strong> Settings > Support</p>
+            <p><strong>Email:</strong> support@yourdomain.com</p>
+        </div>
+
+        <section>
+            <h2>🔒 Privacy & Data Protection</h2>
+            <p>We comply with all applicable data protection regulations including GDPR and CCPA.</p>
+
+            <h3>Your Rights</h3>
+            <ul>
+                <li>Access your personal data</li>
+                <li>Request data deletion</li>
+                <li>Object to data processing</li>
+                <li>Data portability (upon request)</li>
+            </ul>
+
+            <h3>Data Deletion Policy</h3>
+            <ul>
+                <li>Personal data removed from active databases immediately</li>
+                <li>Backups retained for up to 30 days</li>
+                <li>Legal/compliance data retained for up to 90 days</li>
+                <li>All storage (photos, videos) deleted within 24 hours</li>
+            </ul>
+        </section>
+
+        <footer>
+            <p><strong>Last Updated:</strong> January 5, 2026 | <strong>Version:</strong> 1.0</p>
+            <p>This guide is provided for informational purposes. Account deletion procedures may be updated.</p>
+            <p>Please refer to the in-app deletion flow for the most current process.</p>
+        </footer>
+    </div>
+</body>
+</html>
